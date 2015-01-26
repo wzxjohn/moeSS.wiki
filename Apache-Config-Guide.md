@@ -10,14 +10,17 @@
 
 如果安装成功之后除了首页以外的所有页面都是 404，请检查这个配置。
 
-**如果你不会修改 Apache 的配置文件**，或者你使用的虚拟主机不支持 `.htaccess`，请使用下面这个方法（***不推荐***）：
+***
+**本方法会导致程序运行过程中出现问题，请不要使用！**
 
-在 `application/config/config.php` 中查找：
+~~**如果你不会修改 Apache 的配置文件**，或者你使用的虚拟主机不支持 `.htaccess`，请使用下面这个方法（***不推荐***）：~~
 
-`$config['index_page'] = '';`
+~~在 `application/config/config.php` 中查找：~~
 
-将其修改为：
+~~`$config['index_page'] = '';`~~
 
-`$config['index_page'] = 'index.php';`
+~~将其修改为：~~
 
-本方法通用性强，但是带来的弊端是所有的链接中都会多出`index.php`，如 `https://ss.qaq.moe/index.php/user.html`
+~~`$config['index_page'] = 'index.php';`~~
+
+~~本方法通用性强，但是带来的弊端是所有的链接中都会多出`index.php`，如 `https://ss.qaq.moe/index.php/user.html`~~
