@@ -13,7 +13,7 @@
 		  }
 		  rewrite ^system.* /index.php/$1 break;
 		  if (!-e $request_filename){
-		    rewrite ^(.*)$ /index.php/$1 break;
+		    rewrite ^/(.*)$ /index.php/$1 break;
 		  }
 		}
 >本段代码使用 http://winginx.com/en/htaccess 转换而来，***没有经过测试。***
